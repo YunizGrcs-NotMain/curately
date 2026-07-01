@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curately Health System</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───────────────────────── NAVBAR ───────────────────────── -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="#0288D1"/>
+            <path d="M16 7v18M7 16h18" stroke="white" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="brand-name">Curately <span class="brand-accent">Health</span></span>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#bmi-check">BMI Check</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#bmi-check" class="nav-cta">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#bmi-check">BMI Check</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <!-- ───────────────────────── HERO / CAROUSEL ───────────────────────── -->
+  <section class="hero" id="home">
+    <div class="carousel">
+      <!-- Slide 1 -->
+      <div class="carousel-slide active">
+        <div class="slide-bg slide-bg-1">
+          <div class="slide-shape shape-circle-lg"></div>
+          <div class="slide-shape shape-circle-sm"></div>
+          <div class="slide-shape shape-ring"></div>
+        </div>
+        <div class="slide-content">
+          <div class="slide-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Your Wellness Starts Here
+          </div>
+          <h1>Smart Health <br/><span class="gradient-text">Self-Assessment</span><br/>At Your Fingertips</h1>
+          <p>Take control of your health with our AI-powered BMI calculator, personalized wellness insights, and expert recommendations — all in one place.</p>
+          <div class="hero-actions">
+            <a href="#bmi-check" class="btn-primary">Check Your BMI <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="#services" class="btn-ghost">Learn More</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>50K+</strong><span>Users Checked</span></div>
+            <div class="stat-div"></div>
+            <div class="stat"><strong>98%</strong><span>Accuracy Rate</span></div>
+            <div class="stat-div"></div>
+            <div class="stat"><strong>24/7</strong><span>Available</span></div>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="hero-card-stack">
+            <div class="hero-card hero-card-back">
+              <div class="placeholder-img placeholder-img-rect">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/><circle cx="12" cy="12" r="3" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/></svg>
+                <span>Health Dashboard</span>
+              </div>
+            </div>
+            <div class="hero-card hero-card-main">
+              <div class="placeholder-img placeholder-img-main">
+                <div class="ph-pulse"></div>
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Vitals Monitor</span>
+              </div>
+            </div>
+            <div class="hero-float-badge badge-top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01l-3-3" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              BMI Calculated!
+            </div>
+            <div class="hero-float-badge badge-bottom">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#0288D1" stroke-width="2"/></svg>
+              Healthy Range
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-slide">
+        <div class="slide-bg slide-bg-2">
+          <div class="slide-shape shape-hex"></div>
+          <div class="slide-shape shape-dots"></div>
+        </div>
+        <div class="slide-content">
+          <div class="slide-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="currentColor" stroke-width="2"/></svg>
+            Campus Wellness Program
+          </div>
+          <h1>Your Campus <br/><span class="gradient-text">Health Kiosk</span><br/>Always Open</h1>
+          <p>No appointments needed. Walk in, enter your details, and get instant personalized health insights powered by clinical guidelines and modern technology.</p>
+          <div class="hero-actions">
+            <a href="#bmi-check" class="btn-primary">Start Assessment <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="#about" class="btn-ghost">Our Mission</a>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="placeholder-img placeholder-img-hero2">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>Campus Health Team</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-slide">
+        <div class="slide-bg slide-bg-3">
+          <div class="slide-shape shape-wave"></div>
+        </div>
+        <div class="slide-content">
+          <div class="slide-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Data-Driven Insights
+          </div>
+          <h1>Track, Monitor <br/><span class="gradient-text">&amp; Improve</span><br/>Your Health</h1>
+          <p>Every submission is securely recorded so healthcare staff can monitor trends, follow up with at-risk individuals, and improve campus wellness outcomes.</p>
+          <div class="hero-actions">
+            <a href="#bmi-check" class="btn-primary">Check Now <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a href="#contact" class="btn-ghost">Contact Staff</a>
+          </div>
+        </div>
+        <div class="slide-visual">
+          <div class="chart-visual">
+            <div class="bar-chart">
+              <div class="bar-group">
+                <div class="bar" style="--h:60%"><span>Jan</span></div>
+                <div class="bar" style="--h:75%"><span>Feb</span></div>
+                <div class="bar" style="--h:50%"><span>Mar</span></div>
+                <div class="bar" style="--h:90%"><span>Apr</span></div>
+                <div class="bar active-bar" style="--h:80%"><span>May</span></div>
+                <div class="bar" style="--h:70%"><span>Jun</span></div>
+              </div>
+              <p class="chart-label">Monthly Health Checks</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-btn carousel-prev" id="prevBtn" aria-label="Previous">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="carousel-btn carousel-next" id="nextBtn" aria-label="Next">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="carousel-dots" id="carouselDots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── TRUST STRIP ───────────────────────── -->
+  <div class="trust-strip">
+    <div class="trust-container">
+      <span class="trust-label">Trusted by</span>
+      <div class="trust-logos">
+        <div class="trust-logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="4" stroke="#0288D1" stroke-width="2"/><path d="M9 12h6M12 9v6" stroke="#0288D1" stroke-width="2" stroke-linecap="round"/></svg> City General Hospital</div>
+        <div class="trust-logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#0288D1" stroke-width="2"/><path d="M12 8v4l3 3" stroke="#0288D1" stroke-width="2" stroke-linecap="round"/></svg> MediCare Clinics</div>
+        <div class="trust-logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" stroke="#0288D1" stroke-width="2"/></svg> State University</div>
+        <div class="trust-logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> HealthFirst Corp</div>
+        <div class="trust-logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke="#0288D1" stroke-width="2"/></svg> WellnessPlus</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────────────────── ABOUT ───────────────────────── -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visuals">
+          <div class="about-img-stack">
+            <div class="about-img-main placeholder-img placeholder-img-about">
+              <svg width="52" height="52" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Medical Team</span>
+            </div>
+            <div class="about-img-side placeholder-img placeholder-img-side">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/></svg>
+              <span>24/7 Support</span>
+            </div>
+            <div class="about-badge-float">
+              <div class="about-badge">
+                <strong>10+</strong>
+                <span>Years of Excellence</span>
+              </div>
+            </div>
+          </div>
+          <!-- Decorative shapes -->
+          <div class="about-shape-1"></div>
+          <div class="about-shape-2"></div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">About Curately</div>
+          <h2 class="section-title">Empowering Healthier<br/><span class="gradient-text">Communities</span></h2>
+          <p class="section-desc">Curately Health System is a modern digital wellness platform built to bridge the gap between individuals and professional health guidance. We believe that everyone deserves fast, accurate, and judgment-free access to their own health data.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-icon-sm blue-bg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h4>Clinically Validated</h4>
+                <p>Our BMI methodology follows WHO and CDC guidelines for accurate classification.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon-sm teal-bg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="white" stroke-width="2"/><path d="M7 11V7a5 5 0 0110 0v4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h4>Privacy First</h4>
+                <p>Your data is securely handled and only accessible to authorized health professionals.</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon-sm sky-bg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h4>Instant Results</h4>
+                <p>Get your BMI classification and tailored recommendations in under 10 seconds.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── SERVICES ───────────────────────── -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Comprehensive <span class="gradient-text">Wellness Services</span></h2>
+        <p class="section-subtitle">Everything you need to understand and improve your health, all in one seamless platform.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card featured-card">
+          <div class="service-card-img placeholder-img placeholder-img-service">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>BMI Analysis</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>BMI Assessment</h3>
+            <p>Instant body mass index calculation with detailed classification and personalized health messaging.</p>
+            <a href="#bmi-check" class="service-link">Try Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-img placeholder-img placeholder-img-service2">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Preventive Care</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Preventive Care</h3>
+            <p>Evidence-based wellness tips and early intervention strategies tailored to your health profile.</p>
+            <a href="#bmi-check" class="service-link">Learn More <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-img placeholder-img placeholder-img-service3">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="rgba(255,255,255,0.8)" stroke-width="2"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Nurse Monitoring</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon sky">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="white" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h3>Staff Monitoring</h3>
+            <p>All records are securely logged to our health dashboard for nurse and HR staff review and follow-up.</p>
+            <a href="#contact" class="service-link">Contact Staff <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-card-img placeholder-img placeholder-img-service4">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke="rgba(255,255,255,0.8)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Analytics</span>
+          </div>
+          <div class="service-card-body">
+            <div class="service-icon indigo">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Health Analytics</h3>
+            <p>Population-level trend reporting helps campus administrators make data-driven health policy decisions.</p>
+            <a href="#contact" class="service-link">View Demo <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── BMI STATS BANNER ───────────────────────── -->
+  <div class="stats-banner">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="white" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="white" stroke-width="2"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="stat-text"><strong>50,000+</strong><span>Health Checks Done</span></div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="white" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div class="stat-text"><strong>200+</strong><span>Partner Institutions</span></div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <div class="stat-text"><strong>4.9/5</strong><span>Average Rating</span></div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="stat-text"><strong>98%</strong><span>Clinical Accuracy</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ───────────────────────── BMI CHECKER ───────────────────────── -->
+  <section class="bmi-section" id="bmi-check">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Health Self-Check</div>
+        <h2 class="section-title">Check Your <span class="gradient-text">BMI Now</span></h2>
+        <p class="section-subtitle">Fill in your details below for an instant, personalized wellness assessment.</p>
+      </div>
+      <div class="bmi-layout">
+        <div class="bmi-form-wrap">
+          <form id="bmiForm" class="bmi-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/></svg>
+                  Full Name
+                </label>
+                <input type="text" id="name" name="name" placeholder="e.g. Maria Santos" required />
+                <span class="field-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="age">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/><path d="M16 2v4M8 2v4M3 10h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Age
+                </label>
+                <input type="number" id="age" name="age" placeholder="e.g. 21" min="1" max="120" required />
+                <span class="field-error" id="ageError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="sex">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/><path d="M4 20c0-4 3.58-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                Biological Sex
+              </label>
+              <div class="radio-group">
+                <label class="radio-option">
+                  <input type="radio" name="sex" value="Female" />
+                  <span class="radio-custom"></span>
+                  Female
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="sex" value="Male" />
+                  <span class="radio-custom"></span>
+                  Male
+                </label>
+                <label class="radio-option">
+                  <input type="radio" name="sex" value="Other" />
+                  <span class="radio-custom"></span>
+                  Other
+                </label>
+              </div>
+              <span class="field-error" id="sexError"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="weight">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 2h12l1 5H5L6 2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M3 7h18l-2 15H5L3 7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                  Weight (kg)
+                </label>
+                <input type="number" id="weight" name="weight" placeholder="e.g. 65" min="1" step="0.1" required />
+                <span class="field-error" id="weightError"></span>
+              </div>
+              <div class="form-group">
+                <label for="height">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M8 4l4-2 4 2M8 20l4 2 4-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Height (cm)
+                </label>
+                <input type="number" id="height" name="height" placeholder="e.g. 165" min="1" step="0.1" required />
+                <span class="field-error" id="heightError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Additional Notes <span class="optional">(optional)</span>
+              </label>
+              <textarea id="notes" name="notes" placeholder="Any health concerns or notes for the health staff..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Calculate My BMI
+            </button>
+          </form>
+        </div>
+
+        <!-- Result Card -->
+        <div class="result-panel" id="resultPanel">
+          <div class="result-placeholder" id="resultPlaceholder">
+            <div class="result-placeholder-icon">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="#B3E5FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Your Results Will Appear Here</h3>
+            <p>Fill out the form and click "Calculate My BMI" to see your personalized health assessment.</p>
+            <div class="bmi-scale">
+              <div class="scale-bar">
+                <div class="scale-seg underweight"><span>Under</span></div>
+                <div class="scale-seg normal"><span>Normal</span></div>
+                <div class="scale-seg overweight"><span>Over</span></div>
+                <div class="scale-seg obese"><span>Obese</span></div>
+              </div>
+              <div class="scale-labels">
+                <span>18.5</span><span>25</span><span>30</span>
+              </div>
+            </div>
+          </div>
+          <div class="result-card hidden" id="resultCard">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Submission History -->
+      <div class="history-section" id="historySection" style="display:none">
+        <h3 class="history-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3M12 2a10 10 0 100 20A10 10 0 0012 2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Recent Submissions
+        </h3>
+        <div class="history-list" id="historyList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── HOW IT WORKS ───────────────────────── -->
+  <section class="how-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Simple Process</div>
+        <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Enter Your Details</h4>
+          <p>Provide your name, age, sex, weight, and height in our secure form.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>BMI Calculated</h4>
+          <p>Our algorithm instantly computes your BMI using the WHO-standard formula.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M14.5 10c-.83 0-1.5-.67-1.5-1.5v-5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5z" stroke="#0288D1" stroke-width="2"/><path d="M20.5 10H19V8.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z" stroke="#0288D1" stroke-width="2"/><path d="M9.5 14c.83 0 1.5.67 1.5 1.5v5c0 .83-.67 1.5-1.5 1.5S8 21.33 8 20.5v-5c0-.83.67-1.5 1.5-1.5z" stroke="#0288D1" stroke-width="2"/><path d="M3.5 14H5v1.5c0 .83-.67 1.5-1.5 1.5S2 16.33 2 15.5 2.67 14 3.5 14z" stroke="#0288D1" stroke-width="2"/><path d="M14 14.5c0-.83.67-1.5 1.5-1.5h5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-5c-.83 0-1.5-.67-1.5-1.5z" stroke="#0288D1" stroke-width="2"/><path d="M15 19v-1.5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5V19" stroke="#0288D1" stroke-width="2"/><path d="M10 9.5C10 8.67 9.33 8 8.5 8h-5C2.67 8 2 8.67 2 9.5S2.67 11 3.5 11h5c.83 0 1.5-.67 1.5-1.5z" stroke="#0288D1" stroke-width="2"/><path d="M9 5v1.5C9 7.33 8.33 8 7.5 8S6 7.33 6 6.5V5" stroke="#0288D1" stroke-width="2"/></svg>
+          </div>
+          <h4>Get Recommendations</h4>
+          <p>Receive a color-coded result card with category-specific wellness advice.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5 19.79 19.79 0 01.12 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Staff Follow-Up</h4>
+          <p>Your record is saved and our health staff may follow up if action is recommended.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── TESTIMONIALS ───────────────────────── -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">What People Say</div>
+        <h2 class="section-title">Real Stories, <span class="gradient-text">Real Results</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-avatar placeholder-img placeholder-img-avatar">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/></svg>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Curately made it so easy to check my health status without making a clinic appointment. The result card was clear and the advice was genuinely helpful!"</p>
+          <div class="testimonial-author">
+            <strong>Maria Santos</strong>
+            <span>3rd Year Nursing Student</span>
+          </div>
+        </div>
+        <div class="testimonial-card featured-testimonial">
+          <div class="testimonial-avatar placeholder-img placeholder-img-avatar2">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/></svg>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"As the school nurse, I love being able to see all submissions in one place. The data has helped us identify students who need follow-up care before problems escalate."</p>
+          <div class="testimonial-author">
+            <strong>Nurse Ana Reyes, RN</strong>
+            <span>Campus Health Services</span>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-avatar placeholder-img placeholder-img-avatar3">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="7" r="4" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/></svg>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The interface is clean and professional. I feel like I'm using a real medical tool, not just a basic calculator. It's become part of my monthly routine."</p>
+          <div class="testimonial-author">
+            <strong>James Villanueva</strong>
+            <span>HR Officer, TechCorp Inc.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── CTA BANNER ───────────────────────── -->
+  <section class="cta-section">
+    <div class="cta-shapes">
+      <div class="cta-shape cta-shape-1"></div>
+      <div class="cta-shape cta-shape-2"></div>
+      <div class="cta-shape cta-shape-3"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content">
+        <div class="cta-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h2>Ready to Check Your Health?</h2>
+        <p>It takes less than 60 seconds. No appointment needed. Completely free.</p>
+        <a href="#bmi-check" class="cta-btn">Start Your Assessment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── CONTACT ───────────────────────── -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">Contact Our <span class="gradient-text">Health Team</span></h2>
+          <p>Our wellness staff are here to help. Reach out for follow-up consultations, program inquiries, or partnership opportunities.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5 19.79 19.79 0 01.12 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <span>+1 (800) CURATELY</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 6l-10 7L2 6" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <span>health@curately.edu</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke="#0288D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="10" r="3" stroke="#0288D1" stroke-width="2"/></svg>
+              </div>
+              <div>
+                <strong>Location</strong>
+                <span>Health Services Building, Room 101</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-img-wrap">
+          <div class="placeholder-img placeholder-img-contact">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.5 19.79 19.79 0 01.12 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.09a16 16 0 006 6l.45-.45a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Contact Our Team</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── FOOTER ───────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-brand">
+            <div class="brand-icon">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="8" fill="#0288D1"/>
+                <path d="M16 7v18M7 16h18" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="brand-name" style="color:white">Curately <span class="brand-accent">Health</span></span>
+          </div>
+          <p>Empowering individuals with data-driven health insights for a healthier tomorrow.</p>
+          <div class="social-links">
+            <a class="social-btn" href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="social-btn" href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="social-btn" href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Platform</h5>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Services</a>
+          <a href="#bmi-check">BMI Check</a>
+        </div>
+        <div class="footer-links">
+          <h5>Support</h5>
+          <a href="#contact">Contact</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+        </div>
+        <div class="footer-links">
+          <h5>Health Resources</h5>
+          <a href="#">WHO Guidelines</a>
+          <a href="#">CDC Health Tips</a>
+          <a href="#">Nutrition Guide</a>
+          <a href="#">Fitness Resources</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> Curately Health System. All rights reserved.</p>
+        <p>Built with care for campus wellness.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbyC8GfjEVD9XvklnD0e5O6W8lfhfhD-nskUHGOK1ZPxCnOflIDWNGapk2etOc5_UHjtXA/exec';
+
+// ── In-memory submission history array (loop demo) ──
+const submissionHistory = [];
+
+// ════════════════════════════════════════
+// NAVBAR: scroll shadow + mobile toggle
+// ════════════════════════════════════════
+const navbar = document.querySelector('.navbar');
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 20);
+});
+
+hamburger.addEventListener('click', () => {
+  mobileMenu.classList.toggle('open');
+});
+
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => mobileMenu.classList.remove('open'));
+});
+
+// ════════════════════════════════════════
+// CAROUSEL
+// ════════════════════════════════════════
+let currentSlide = 0;
+const slides = document.querySelectorAll('.carousel-slide');
+const dots   = document.querySelectorAll('.dot');
+let autoplayTimer = null;
+
+function goToSlide(index) {
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = (index + slides.length) % slides.length;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+
+function startAutoplay() {
+  stopAutoplay();
+  autoplayTimer = setInterval(() => goToSlide(currentSlide + 1), 5000);
+}
+
+function stopAutoplay() {
+  if (autoplayTimer) clearInterval(autoplayTimer);
+}
+
+document.getElementById('nextBtn').addEventListener('click', () => {
+  goToSlide(currentSlide + 1);
+  startAutoplay();
+});
+
+document.getElementById('prevBtn').addEventListener('click', () => {
+  goToSlide(currentSlide - 1);
+  startAutoplay();
+});
+
+dots.forEach(dot => {
+  dot.addEventListener('click', () => {
+    goToSlide(parseInt(dot.dataset.index));
+    startAutoplay();
+  });
+});
+
+// Start autoplay
+startAutoplay();
+
+// ════════════════════════════════════════
+// FOOTER YEAR
+// ════════════════════════════════════════
+document.getElementById('footerYear').textContent = new Date().getFullYear();
+
+// ════════════════════════════════════════
+// BMI FORM SUBMISSION
+// ════════════════════════════════════════
+document.getElementById('bmiForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+
+  // ── LOOP: validate all required text/number fields in one pass ──
+  const requiredFields = [
+    { id: 'name',   errorId: 'nameError',   label: 'Full name is required.' },
+    { id: 'age',    errorId: 'ageError',    label: 'Please enter your age.' },
+    { id: 'weight', errorId: 'weightError', label: 'Please enter your weight.' },
+    { id: 'height', errorId: 'heightError', label: 'Please enter your height.' },
+  ];
+
+  let isValid = true;
+
+  for (const field of requiredFields) {
+    const el    = document.getElementById(field.id);
+    const errEl = document.getElementById(field.errorId);
+    errEl.textContent = '';
+    el.style.borderColor = '';
+  }
+
+  for (const field of requiredFields) {
+    const el    = document.getElementById(field.id);
+    const errEl = document.getElementById(field.errorId);
+    const val   = el.value.trim();
+
+    // ── IF-ELSE: per-field validation logic ──
+    if (val === '' || val === null) {
+      errEl.textContent = field.label;
+      el.style.borderColor = '#e53935';
+      isValid = false;
+    } else if ((field.id === 'weight' || field.id === 'height') && parseFloat(val) <= 0) {
+      errEl.textContent = 'Value must be greater than zero.';
+      el.style.borderColor = '#e53935';
+      isValid = false;
+    } else if (field.id === 'age') {
+      const age = parseInt(val);
+      if (isNaN(age) || age < 1 || age > 120) {
+        errEl.textContent = 'Enter a valid age between 1 and 120.';
+        el.style.borderColor = '#e53935';
+        isValid = false;
+      }
+    }
+  }
+
+  // Sex validation
+  const sexSelected = document.querySelector('input[name="sex"]:checked');
+  const sexError    = document.getElementById('sexError');
+  sexError.textContent = '';
+
+  if (!sexSelected) {
+    sexError.textContent = 'Please select your biological sex.';
+    isValid = false;
+  }
+
+  if (!isValid) return;
+
+  // ── Collect values ──
+  const name     = document.getElementById('name').value.trim();
+  const age      = parseInt(document.getElementById('age').value);
+  const sex      = sexSelected.value;
+  const weight   = parseFloat(document.getElementById('weight').value);
+  const heightCm = parseFloat(document.getElementById('height').value);
+  const notes    = document.getElementById('notes').value.trim();
+
+  const heightM = heightCm / 100;
+  const bmi     = +(weight / (heightM * heightM)).toFixed(1);
+
+  let category, message, color, bgGradient;
+
+  // ── SWITCH-CASE: classify BMI and set messaging ──
+  switch (true) {
+    case bmi < 18.5:
+      category   = 'Underweight';
+      message    = 'Your BMI suggests you may be underweight. Consider consulting a nutritionist about a balanced, calorie-sufficient diet rich in proteins and healthy fats. Regular meals and strength training can help you reach a healthy weight range.';
+      color      = '#1565c0';
+      bgGradient = 'linear-gradient(135deg, #1565c0, #1976d2, #5DADE2)';
+      break;
+    case bmi < 25:
+      category   = 'Normal Weight';
+      message    = 'Great news! Your BMI falls within the healthy range. Keep maintaining your balanced diet and regular physical activity. Schedule routine check-ups to monitor your health over time and maintain this excellent status.';
+      color      = '#2e7d32';
+      bgGradient = 'linear-gradient(135deg, #2e7d32, #388e3c, #58D68D)';
+      break;
+    case bmi < 30:
+      category   = 'Overweight';
+      message    = 'Your BMI indicates you are slightly above the healthy range. Consider incorporating more physical activity — aim for at least 150 minutes of moderate exercise weekly. Focus on whole foods, reduce processed sugar, and stay well hydrated.';
+      color      = '#e65100';
+      bgGradient = 'linear-gradient(135deg, #e65100, #ef6c00, #F5B041)';
+      break;
+    default:
+      category   = 'Obese';
+      message    = 'Your BMI is in the obese range. We strongly recommend consulting a healthcare provider or dietitian for a personalized plan. Small, sustainable changes to diet and activity levels can make a significant difference over time.';
+      color      = '#b71c1c';
+      bgGradient = 'linear-gradient(135deg, #b71c1c, #c62828, #EC7063)';
+  }
+
+  // ── Show result card ──
+  showResult({ name, age, sex, weight, heightCm, bmi, category, message, bgGradient, color });
+
+  // ── Save to history and re-render ──
+  const record = {
+    name, age, sex, weight, heightCm, bmi, category, color,
+    time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
+  };
+  submissionHistory.unshift(record);
+  renderHistory();
+
+  // ── Send to Google Apps Script ──
+  recordSubmission({ name, age, sex, weight, heightCm, bmi, category, notes });
+});
+
+// ════════════════════════════════════════
+// RENDER RESULT CARD
+// ════════════════════════════════════════
+function showResult({ name, age, sex, weight, heightCm, bmi, category, message, bgGradient }) {
+  const placeholder = document.getElementById('resultPlaceholder');
+  const card        = document.getElementById('resultCard');
+
+  placeholder.style.display = 'none';
+  card.classList.remove('hidden');
+
+  card.innerHTML = `
+    <div class="result-header" style="background: ${bgGradient}">
+      <div class="result-bmi-value">${bmi}</div>
+      <div class="result-bmi-label">Body Mass Index</div>
+      <span class="result-category">${category}</span>
+    </div>
+    <div class="result-body">
+      <div class="result-name">Results for ${name}</div>
+      <p class="result-message">${message}</p>
+      <div class="result-meta">
+        <div class="result-meta-item">
+          <span>Age</span>
+          <strong>${age} yrs</strong>
+        </div>
+        <div class="result-meta-item">
+          <span>Weight</span>
+          <strong>${weight} kg</strong>
+        </div>
+        <div class="result-meta-item">
+          <span>Height</span>
+          <strong>${heightCm} cm</strong>
+        </div>
+      </div>
+      <div class="result-scale">
+        <div class="scale-bar">
+          <div class="scale-seg underweight"></div>
+          <div class="scale-seg normal"></div>
+          <div class="scale-seg overweight"></div>
+          <div class="scale-seg obese"></div>
+        </div>
+        <div class="scale-labels">
+          <span>18.5</span><span>25</span><span>30</span>
+        </div>
+      </div>
+      <p style="font-size:0.72rem; color:#aabcc9; margin-top:12px; text-align:center;">
+        This result has been logged for health staff review.
+      </p>
+    </div>
+  `;
+
+  // Smooth scroll to result
+  card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+// ════════════════════════════════════════
+// RENDER HISTORY LIST (uses loop)
+// ════════════════════════════════════════
+function renderHistory() {
+  const section    = document.getElementById('historySection');
+  const listEl     = document.getElementById('historyList');
+  section.style.display = 'block';
+  listEl.innerHTML = '';
+
+  // ── LOOP: render each submission in the history array ──
+  submissionHistory.forEach(record => {
+    const item = document.createElement('div');
+    item.className = 'history-item';
+    item.innerHTML = `
+      <div class="history-dot" style="background: ${record.color}"></div>
+      <div class="history-item-info">
+        <strong>${record.name}</strong>
+        <span>${record.sex}, ${record.age} yrs &mdash; ${record.weight}kg / ${record.heightCm}cm</span>
+      </div>
+      <div class="history-bmi" style="color: ${record.color}">${record.bmi}</div>
+      <div class="history-time">${record.time}</div>
+    `;
+    listEl.appendChild(item);
+  });
+}
+
+// ════════════════════════════════════════
+// GOOGLE APPS SCRIPT — Record Submission
+// ════════════════════════════════════════
+function recordSubmission(record) {
+  fetch(WEB_APP_URL, {
+    method: "POST",
+    mode: "no-cors",
+    body: new URLSearchParams(record)
+})
+  .then(res => res.text())
+  .then(console.log)
+  .catch(console.error);
+
+
+}
+
+  </script>
+</body>
+</html>
